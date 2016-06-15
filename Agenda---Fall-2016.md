@@ -1,6 +1,12 @@
+# Prerequisites
+
+* A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
+* Anaconda - Python 2.7
+* Git (not GitHub)
+
 # Week 1 (July 11) - Introduction to Python
 
-* Python History & General info
+* Python History & General info & About me
 * Setup
 * 4 ways to Python (script, python from shell, python from shell, jupiter notebook)
 * About this class
