@@ -1,1 +1,1 @@
-Welcome to the pyto wiki!
+Welcome to the 2016 Fall Python Class!
