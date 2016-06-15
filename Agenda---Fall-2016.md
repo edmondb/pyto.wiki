@@ -31,4 +31,4 @@
 # Week 19 (November 14) - 
 # Week 20 (November 28) -
 # Week 21 (December 5) -  
-# Week 21 (December 12) - End of Class Party!
+# Week 22 (December 12) - End of Class Party!
