@@ -2,7 +2,6 @@
 
 * A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
 * Anaconda for Python 2.7
-* Git (not GitHub)
 
 # Week 1 (July 19) - Introduction to Python
 
