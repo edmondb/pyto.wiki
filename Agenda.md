@@ -9,6 +9,8 @@
 * About this class
 * Python History
 * Python 2/3
-* 4 ways to Python (script, python from shell, python from shell, jupiter notebook)
-* Python used as a calculator
-* Assignment
+* 4 ways to Python
+  * as a script,
+  * the python shell,
+  * the ipython shell,
+  * a jupyter notebook.
