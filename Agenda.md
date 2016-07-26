@@ -21,4 +21,4 @@
 * Comments
 * Variables
 
-* Assignment - Due __August 2__
+__Assignment - Due August 2__
