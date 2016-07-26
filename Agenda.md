@@ -13,3 +13,12 @@
   * the python shell,
   * the ipython shell,
   * a jupyter notebook.
+
+# Week 2 (July 26) - Python Introduction (continued)
+
+* Python as a Calculator
+* Data Types
+* Comments
+* Variables
+
+* Assignment - Due __August 2__
