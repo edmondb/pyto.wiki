@@ -1,9 +1,9 @@
-# Prerequisites
+### Prerequisites
 
 * A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
 * Anaconda for Python 2.7
 
-# Week 1 (July 19) - Introduction to Python
+### Week 1 (July 19) - Introduction to Python
 
 * About this class
 * Python History
@@ -14,7 +14,7 @@
   * the ipython shell,
   * a jupyter notebook.
 
-# Week 2 (July 26) - Python Introduction (continued)
+### Week 2 (July 26) - Python Introduction (continued)
 
 * Python as a Calculator
 * Data Types
