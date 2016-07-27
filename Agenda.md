@@ -21,4 +21,4 @@
 * Comments
 * Variables
 
-__Assignment - Due August 2__
+__[Assignment - Due August 2](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)__
