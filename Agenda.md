@@ -22,3 +22,12 @@
 * Variables
 
 __[Assignment - Due August 2](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)__
+
+### Week 3 (August 2) - Strings
+
+* Single/Multi-Line Strings
+* Slicing
+* User-Input
+* Formatting
+
+__[Assignment - Due August 9](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)__
