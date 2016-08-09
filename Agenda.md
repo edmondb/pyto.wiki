@@ -31,7 +31,8 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Solution
 * User-Input
 * Formatting
 
-__[Assignment - Due August 9](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)__
+__[Assignment - Due August 9](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)__  
+__[Answers](https://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Solutions.ipynb)__
 
 ### Week 4 (August 9) - Imports and Lists
 
