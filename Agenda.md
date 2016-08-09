@@ -21,7 +21,7 @@
 * Comments
 * Variables
 
-__[Assignment - Due August 2](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)__
+__[Assignment - Due August 2](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)__  
 __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Solutions.ipynb)__
 
 ### Week 3 (August 2) - Strings
