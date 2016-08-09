@@ -32,3 +32,12 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Solution
 * Formatting
 
 __[Assignment - Due August 9](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)__
+
+### Week 4 (August 9) - Imports and Lists
+
+* Import Statements
+  * numpy
+  * matplotlib to plot a single point
+* Lists
+
+__[Assignment - Due August 16](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)__
