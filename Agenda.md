@@ -3,7 +3,7 @@
 * A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
 * Anaconda for Python 2.7
 
-### [Week 1 (July 19) - Introduction to Python](http://github.com/edmondb/pyto/blob/master/Lectures/Week_01/Introduction.ipynb)
+### Week 1 (July 19) - [Introduction to Python](http://github.com/edmondb/pyto/blob/master/Lectures/Week_01/Introduction.ipynb)
 
 * About this class
 * Python History
@@ -14,7 +14,7 @@
   * the ipython shell,
   * a jupyter notebook.
 
-### [Week 2 (July 26) - Python Introduction (continued)](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)
+### Week 2 (July 26) - [Python Introduction (continued)](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)
 
 * Python as a Calculator
 * Data Types
@@ -24,7 +24,7 @@
 __[Assignment - Due August 2](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Intro_Continued.ipynb)__  
 __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Solutions.ipynb)__
 
-### [Week 3 (August 2) - Strings](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)
+### Week 3 (August 2) - [Strings](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)
 
 * Single/Multi-Line Strings
 * Slicing
@@ -34,7 +34,7 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_02/Solution
 __[Assignment - Due August 9](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Strings.ipynb)__  
 __[Answers](https://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Solutions.ipynb)__
 
-### [Week 4 (August 9) - Imports and Lists](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)
+### Week 4 (August 9) - [Imports and Lists](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)
 
 * Import Statements
   * numpy
