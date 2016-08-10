@@ -42,3 +42,10 @@ __[Answers](https://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Solutio
 * Lists
 
 __[Assignment - Due August 16](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)__
+
+### Week 5 (August 15) - Loops
+
+* The `range()` Function
+* `for` Loop
+* `while` Loop
+* The `numpy.linspace()` Function
