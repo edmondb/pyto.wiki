@@ -53,4 +53,11 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/Solution
 
 __Assignment - No Assignment!__
 
-### Week 6 (August 23) - Cancelled
+### Week 6 (August 30) - [Conditionals](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)
+
+* Review
+* Tuples
+* Dictionaries
+* Conditionals
+
+__[Assignment - Due September 6](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)__
