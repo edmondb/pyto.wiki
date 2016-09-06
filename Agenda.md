@@ -61,3 +61,5 @@ __Assignment - No Assignment!__
 * Conditionals
 
 __[Assignment - Due September 6](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)__
+
+### Week 7 (September 6) - Cancelled!
