@@ -69,3 +69,5 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solution
 * Modules
 
 __Assignment - No Assignment!__
+
+### Week 8 (September 20) - CANCELLED!
