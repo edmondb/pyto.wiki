@@ -41,7 +41,7 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_03/Solution
   * matplotlib to plot a single point
 * Lists
 
-__[Assignment - Due August 16](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)__
+__[Assignment - Due August 16](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/imports_lists.ipynb)__  
 __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_04/Solutions.ipynb)__
 
 ### Week 5 (August 15) - [Loops](http://github.com/edmondb/pyto/blob/master/Lectures/Week_05/Loops.ipynb)
@@ -60,6 +60,12 @@ __Assignment - No Assignment!__
 * Dictionaries
 * Conditionals
 
-__[Assignment - Due September 6](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)__
+__[Assignment - Due September 6](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)__  
+__[Answers]((http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solutions.ipynb))__
 
-### Week 7 (September 6) - Cancelled!
+### Week 7 (September 13) - [Functions and Modules](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/functions_modules.ipynb)
+
+* Functions
+* Modules
+
+__Assignment - No Assignment!__
