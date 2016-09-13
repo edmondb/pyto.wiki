@@ -61,7 +61,7 @@ __Assignment - No Assignment!__
 * Conditionals
 
 __[Assignment - Due September 6](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/conditionals.ipynb)__  
-__[Answers]((http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solutions.ipynb))__
+__[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solutions.ipynb)__
 
 ### Week 7 (September 13) - [Functions and Modules](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/functions_modules.ipynb)
 
