@@ -76,5 +76,3 @@ __Assignment - No Assignment!__
 
 * Functional Programming vs OOP
 * Objects
-
-__Assignment - Take-Home Quiz__
