@@ -70,7 +70,7 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solution
 
 __Assignment - No Assignment!__
 
-### Week 8 (September 27) - __Cancelled!___
+### Week 8 (September 27) - __Cancelled!__
 
 ### Week 9 (October 4) - Functional Programming and Objects
 
