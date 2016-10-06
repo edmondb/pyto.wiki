@@ -77,3 +77,43 @@ __Assignment - No Assignment!__
 * Objects
 
 __[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/11
+
+### Week 9 (October 11) - [Object Oriented Programming - Part I]()
+
+* object
+* Classes
+  * Definition
+  * Attributes
+  * Methods
+
+### Week 10 (October 18) - __Cancelled__
+
+### Week 11 (October 25) - [Object Oriented Programming - Part II]()
+
+* Classes
+  * Inheritance
+  * Overloading/Polymorphism
+  * self
+  * `__init__`
+
+### Week 12 (November 1) - [Package Development]()
+
+* Eggs/Wheels
+* Basic Example
+* PyPI
+
+---
+
+This section begins the "whiteboard topics".
+
+### Week 13 (November 8) - Topic #1
+
+### Week 14 (November 15) - Topic #2
+
+### Week 15 (November 22) - __Cancelled__
+
+### Week 16 (November 29) - Topic #3
+
+### Week 17 (December 6) - Topic #4
+
+### Week 18 (December 13) - Last Class - Pie Party!
