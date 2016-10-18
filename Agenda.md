@@ -70,15 +70,15 @@ __[Answers](http://github.com/edmondb/pyto/blob/master/Lectures/Week_06/Solution
 
 __Assignment - No Assignment!__
 
-### Week 8 (October 25) - [Functional Programming and Objects](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/functional_programming.ipynb)
+### Week 8 (October 4) - [Functional Programming and Objects](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/functional_programming.ipynb)
 
 * Review
 * Functional Programming vs OOP
 * Objects
 
-__[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/25
+__[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/4
 
-### Week 9 (November 1) - [Object Oriented Programming - Part I]()
+### Week 9 (October 25) - [Object Oriented Programming - Part I]()
 
 * object
 * Classes
@@ -86,7 +86,7 @@ __[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb
   * Attributes
   * Methods
 
-### Week 10 (November 8) - [Object Oriented Programming - Part II]()
+### Week 10 (November 1) - [Object Oriented Programming - Part II]()
 
 * Classes
   * Inheritance
@@ -94,16 +94,22 @@ __[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb
   * self
   * `__init__`
 
+### Week 11 (November 8) - [Package Development]()
+
+* The Basic Package
+* PyPI
+* Eggs/Wheels
+
 ---
 
 This section begins the "whiteboard topics".
 
-### Week 11 (November 15) - Topic Session #1
+### Week 12 (November 15) - Topic Session #1
 
-### Week 12 (November 22) - __Cancelled__
+### Week 13 (November 22) - __Cancelled__
 
-### Week 13 (November 29) - Topic Session #2
+### Week 14 (November 29) - Topic Session #2
 
-### Week 14 (December 6) - Topic Session #3
+### Week 15 (December 6) - Topic Session #3
 
-### Week 15 (December 13) - Last Class - Pie Party!
+### Week 16 (December 13) - Last Class - Pie Party!
