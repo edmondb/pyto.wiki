@@ -78,7 +78,7 @@ __Assignment - No Assignment!__
 
 __[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/4
 
-### Week 9 (October 25) - [Object Oriented Programming - Part I]()
+### Week 9 (October 25) - [Object Oriented Programming - Part I](http://github.com/edmondb/pyto/blob/master/Lectures/Week_09/OOP_part1.ipynb)
 
 * object
 * Classes
