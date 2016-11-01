@@ -76,7 +76,8 @@ __Assignment - No Assignment!__
 * Functional Programming vs OOP
 * Objects
 
-__[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/4
+__[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb)__ - Due 10/4  
+__[Solutions](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz_Solutions.ipynb)__
 
 ### Week 9 (October 25) - [Object Oriented Programming - Part I](http://github.com/edmondb/pyto/blob/master/Lectures/Week_09/OOP_part1.ipynb)
 
@@ -86,7 +87,7 @@ __[Quiz!](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz.ipynb
   * Attributes
   * Methods
 
-### Week 10 (November 1) - [Object Oriented Programming - Part II]()
+### Week 10 (November 1) - [Object Oriented Programming - Part II](http://github.com/edmondb/pyto/blob/master/Lectures/Week_10/OOP_part2.ipynb)
 
 * Classes
   * Inheritance
