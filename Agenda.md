@@ -105,12 +105,8 @@ __[Solutions](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz_S
 
 This section begins the "whiteboard topics".
 
-### Week 12 (November 15) - Topic Session #1
+### Week 12 (November 15) - __Cancelled__
 
 ### Week 13 (November 22) - __Cancelled__
 
-### Week 14 (November 29) - Topic Session #2
-
-### Week 15 (December 6) - Topic Session #3
-
-### Week 16 (December 13) - Last Class - Pie Party!
+### Week 14 (November 29) - Topic Session #1 (End of class.)
