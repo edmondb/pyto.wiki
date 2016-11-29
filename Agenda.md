@@ -95,7 +95,7 @@ __[Solutions](http://github.com/edmondb/pyto/blob/master/Lectures/Week_08/Quiz_S
   * self
   * `__init__`
 
-### Week 11 (November 8) - [Package Development]()
+### Week 11 (November 8) - [Package Development](http://github.com/edmondb/pyto/blob/master/Lectures/Week_11/packaging.pptx)
 
 * The Basic Package
 * PyPI
@@ -109,4 +109,4 @@ This section begins the "whiteboard topics".
 
 ### Week 13 (November 22) - __Cancelled__
 
-### Week 14 (November 29) - Topic Session #1 (End of class.)
+### Week 14 (November 29) - [Topic Session #1](http://github.com/edmondb/pyto/blob/master/Lectures/Week_12/WhiteBoard_Topics_1.ipynb) (End of class.)
