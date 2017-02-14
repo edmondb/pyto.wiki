@@ -13,3 +13,5 @@
   * the python shell,
   * the ipython shell,
   * a jupyter notebook.
+
+[Homework 1](https://github.com/edmondb/pyto/blob/master/lectures/week_01/hw1.ipynb) - __Due February 21__
