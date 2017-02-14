@@ -3,7 +3,7 @@
 * A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
 * Anaconda for Python 3.6
 
-### Week 1 (February 14) - [Introduction to Python]()
+### Week 1 (February 14) - [Introduction to Python](https://github.com/edmondb/pyto/blob/master/lectures/week_01/Introduction.ipynb)
 
 * About this class
 * Python History
