@@ -15,3 +15,11 @@
   * a jupyter notebook.
 
 [Homework 1](https://github.com/edmondb/pyto/blob/master/lectures/week_01/hw1.ipynb) - __Due February 21__
+
+### Week 2 (February 21) - [Introduction to Python (continued)](https://github.com/edmondb/pyto/blob/master/lectures/week_02/Introduction%20Part%202.ipynb)
+
+* Python as a Calculator
+* Data Types
+* Commenting
+* Variables
+* Strings (Part 1)
