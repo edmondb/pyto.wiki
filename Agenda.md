@@ -24,7 +24,11 @@
 * Variables
 * Strings (Part 1)
 
-### Week 3 (February 28) - [Strings and Imports]()
+### Week 3 (February 28) - [Strings, Imports, and Lists](https://github.com/edmondb/pyto/blob/master/lectures/week_03/Strings%20Imports%20and%20Lists.ipynb)
 
-* Slicing
+* Strings
+  * Slicing
+  * Input/Output
+  * Unicode
 * Imports
+* Lists
