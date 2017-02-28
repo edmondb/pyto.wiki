@@ -23,3 +23,8 @@
 * Commenting
 * Variables
 * Strings (Part 1)
+
+### Week 3 (February 28) - [Strings and Imports]()
+
+* Slicing
+* Imports
