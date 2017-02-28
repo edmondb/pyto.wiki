@@ -32,3 +32,5 @@
   * Unicode
 * Imports
 * Lists
+
+[Homework 2](https://github.com/edmondb/pyto/blob/master/lectures/week_03/hw2.ipynb) - __Due March 7__
