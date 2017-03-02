@@ -35,4 +35,4 @@
 
 [Homework 2](https://github.com/edmondb/pyto/blob/master/lectures/week_03/hw2.ipynb) - __Due March 14__
 
-### Week 4 (March 7) - __NO CLASS__
+### Week 4 (March 7) - _NO CLASS_
