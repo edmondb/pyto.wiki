@@ -41,9 +41,15 @@
 
 ### Week 6 (March 21) - No Class
 
-### Week 7 (March 28) - Recap + Loops
+### Week 7 (March 28) - [Recap and More!](https://github.com/edmondb/pyto/blob/master/lectures/week_04/loops.ipynb)
 
 * Recap
+* Sequences
 * Loops
+  * for loop
+  * while loop
+* List Comprehensions
 
-[Homework 3]() - __Due April 4__
+### Week 8 (April 4) - [if, defined]()
+
+[Homework 3]() - __Due April 11__
