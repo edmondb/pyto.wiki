@@ -39,4 +39,11 @@
 
 ### Week 5 (March 14) - SNO-CLASS
 
-### Week 6 (March 21) - Loops 
+### Week 6 (March 21) - No Class
+
+### Week 7 (March 28) - Recap + Loops
+
+* Recap
+* Loops
+
+[Homework 3]() - __Due April 4__
