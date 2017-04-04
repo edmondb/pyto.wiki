@@ -33,7 +33,8 @@
 * Imports
 * Lists
 
-[Homework 2](https://github.com/edmondb/pyto/blob/master/lectures/week_03/hw2.ipynb) - __Due March 14__
+[Homework 2](https://github.com/edmondb/pyto/blob/master/lectures/week_03/hw2.ipynb) - __Due March 14__  
+[Answers](https://github.com/edmondb/pyto/blob/master/lectures/week_03/hw2.ipynb)
 
 ### Week 4 (March 7) - No Class
 
@@ -50,6 +51,6 @@
   * while loop
 * List Comprehensions
 
-### Week 8 (April 4) - [if, defined]()
+### Week 8 (April 4) - [Conditionals](https://github.com/edmondb/pyto/blob/master/lectures/week_05/Conditionals.ipynb)
 
-[Homework 3]() - __Due April 11__
+[Homework 3](https://github.com/edmondb/pyto/blob/master/lectures/week_05/hw3.ipynb) - __Due April 18__
