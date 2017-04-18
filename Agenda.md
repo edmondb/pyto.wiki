@@ -53,11 +53,18 @@
 
 ### Week 8 (April 4) - [Conditionals](https://github.com/edmondb/pyto/blob/master/lectures/week_05/Conditionals.ipynb)
 
+* Dictionaries
+* Conditionals
+  * if, elif, else
+
 [Homework 3](https://github.com/edmondb/pyto/blob/master/lectures/week_05/hw3.ipynb) - __Due April 25__
 
 ### Week 9 (April 11) - Class Cancelled
 
-### Week 10 (April 18) - [Functions]()
+### Week 10 (April 18) - [Functions](https://github.com/edmondb/pyto/blob/master/lectures/week_06/Functions.ipynb)
+
+* Function Structures
+* Types of Arguments
 
 ### Week 11 (April 25) - [OOP (Part 1) - Classes]()
 
