@@ -66,7 +66,11 @@
 * Function Structures
 * Types of Arguments
 
-### Week 11 (April 25) - [OOP (Part 1) - Classes]()
+### Week 11 (April 25) - [OOP (Part 1) - Classes](https://github.com/edmondb/pyto/wiki/Agenda)
+
+* The object & class
+* Attributes
+* Methods
 
 ### Week 12 (May 2) - [OOP (Part 2) - Inheritance]()
 
