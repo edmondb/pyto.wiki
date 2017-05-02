@@ -72,6 +72,9 @@
 * Attributes
 * Methods
 
-### Week 12 (May 2) - [OOP (Part 2) - Inheritance]()
+### Week 12 (May 2) - [OOP (Part 2) - Inheritance](https://github.com/edmondb/pyto/blob/master/lectures/week_08/OOP_2.ipynb)
+
+* Inheritance
+* Overloading
 
 ### Week 13 (May 9) - [Modules and Packages - End of Semester]()
