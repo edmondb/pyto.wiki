@@ -57,7 +57,8 @@
 * Conditionals
   * if, elif, else
 
-[Homework 3](https://github.com/edmondb/pyto/blob/master/lectures/week_05/hw3.ipynb) - __Due April 25__
+[Homework 3](https://github.com/edmondb/pyto/blob/master/lectures/week_05/hw3.ipynb) - __Due April 25__  
+[Answers](https://github.com/edmondb/pyto/blob/master/lectures/week_05/hw3.ipynb)
 
 ### Week 9 (April 11) - Class Cancelled
 
@@ -77,4 +78,4 @@
 * Inheritance
 * Overloading
 
-### Week 13 (May 9) - [Modules and Packages - End of Semester]()
+### Week 13 (May 9) - [Modules and Packages - End of Semester](https://github.com/edmondb/pyto/blob/master/lectures/week_09/Packages.ipynb)
