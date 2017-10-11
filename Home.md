@@ -1,1 +1,1 @@
-Welcome to the 2016 Fall Python Class!
+Welcome to the 2017 Fall Python Class!
