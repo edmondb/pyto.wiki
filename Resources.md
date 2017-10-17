@@ -4,4 +4,9 @@
   * Python 2/3:
     * Clock: [http://pythonclock.org/](http://pythonclock.org/)
     * Writing Compatible Code: [http://python-future.org/](http://python-future.org/)
-  
+  * Learn X in Y Minutes (Quick Reference): [http://learnxinyminutes.com/docs/python3/](http://learnxinyminutes.com/docs/python3/)
+* __Miscellaneous - Non-Python Related__
+  * Semantic Versioning: [http://semver.org](http://semver.org)
+  * Version Control: [http://git-scm.com](http://git-scm.com)
+  * Online Repository Hosting: [http://github.com](http://github.com)
+  * GitHub-Flavored Markdown: [http://help.github.com/categories/writing-on-github/](http://help.github.com/categories/writing-on-github/)
