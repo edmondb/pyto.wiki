@@ -4,7 +4,7 @@
 * Anaconda for Python 3.6
 * Refer to email in regards to prior software/programming knowledge.
 
-### Week 1 (October 17) - [Introduction to Python](https://github.com/edmondb/pyto/blob/master/lectures/week_01/Introduction.ipynb)
+### Lecture 1 (October 17) - [Introduction to Python](https://github.com/edmondb/pyto/blob/master/lectures/week_01/Introduction.ipynb)
 
 * About this class
 * Python History
@@ -15,4 +15,6 @@
   * the ipython shell,
   * a jupyter notebook.
 
-### Week 2 (October 31)
+__Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/week_01/hw1.ipynb) - Due October 24
+
+### Lecture 2 (October 31)
