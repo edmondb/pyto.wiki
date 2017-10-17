@@ -14,6 +14,7 @@
   * the python shell,
   * the ipython shell,
   * a jupyter notebook.
+* Python as a Calculator
 
 __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/week_01/hw1.ipynb) - Due October 24
 
