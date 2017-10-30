@@ -7,6 +7,7 @@
     * Writing Compatible Code: [http://python-future.org/](http://python-future.org/)
   * Learn X in Y Minutes (Quick Reference): [http://learnxinyminutes.com/docs/python3/](http://learnxinyminutes.com/docs/python3/)
   * Jupyter Notebook online viewer for presentations: [http://nbviewer.jupyter.org/](http://nbviewer.jupyter.org/)
+  * Python Enhancement Proposals (PEPs): [http://www.python.org/dev/peps/](http://www.python.org/dev/peps/)
 * __Miscellaneous - Non-Python Related__
   * Semantic Versioning: [http://semver.org](http://semver.org)
   * Version Control: [http://git-scm.com](http://git-scm.com)
