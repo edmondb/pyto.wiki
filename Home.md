@@ -18,4 +18,15 @@
 
 __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_01/hw1.ipynb) - Due October 24
 
-### Lecture 2 (October 31)
+### Lecture 2 (October 31) - [Introduction to Python Continued](https://github.com/edmondb/pyto/blob/master/lectures/lecture_02/introduction_2.ipynb)
+
+* Python as a Calculator (continued)
+* Data Types
+* Commenting
+* Variables
+* Strings
+  * Slicing
+  * User-Input
+  * Formatting
+  * Unicode
+  * Changing Strings (Mutable/Immutable Types)
