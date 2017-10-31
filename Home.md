@@ -33,7 +33,9 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
   * Unicode
   * Changing Strings (Mutable/Immutable Types)
 
-### Lecture 3 (November 7) - Self-Taught Online Class with Homework Due November 14
+### Lecture 3 (November 7)
+
+Self-Taught Online Class with Homework Due November 14
 
 ### November 14 - No Class
 
