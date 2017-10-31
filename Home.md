@@ -18,6 +18,8 @@
 
 __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_01/hw1.ipynb) - Due October 24
 
+### October 24 - No Class
+
 ### Lecture 2 (October 31) - [Introduction to Python Continued](https://github.com/edmondb/pyto/blob/master/lectures/lecture_02/introduction_2.ipynb)
 
 * Python as a Calculator (continued)
@@ -30,3 +32,9 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
   * Formatting
   * Unicode
   * Changing Strings (Mutable/Immutable Types)
+
+### Lecture 3 (November 7) - Self-Taught Online Class with Homework Due November 14
+
+### November 14 - No Class
+
+### Lecture 4 (November 21)
