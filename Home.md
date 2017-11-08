@@ -4,7 +4,7 @@
 * Anaconda for Python 3.6
 * Refer to email in regards to prior software/programming knowledge.
 
-### Lecture 1 (October 17) - [Introduction to Python](https://github.com/edmondb/pyto/blob/master/lectures/lecture_01/Introduction.ipynb)
+### Lecture 1 (October 17) - [Introduction to Python](http://github.com/edmondb/pyto/blob/master/lectures/lecture_01/Introduction.ipynb)
 
 * About this class
 * Python History
@@ -20,7 +20,7 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 
 ### October 24 - No Class
 
-### Lecture 2 (October 31) - [Introduction to Python Continued](https://github.com/edmondb/pyto/blob/master/lectures/lecture_02/introduction_2.ipynb)
+### Lecture 2 (October 31) - [Introduction to Python Continued](http://github.com/edmondb/pyto/blob/master/lectures/lecture_02/introduction_2.ipynb)
 
 * Python as a Calculator (continued)
 * Data Types
@@ -33,9 +33,17 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
   * Unicode
   * Changing Strings (Mutable/Immutable Types)
 
-### Lecture 3 (November 7)
+### Lecture 3 (November 7) - [Data Structures](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/Data%20Structures.ipynb)
 
-Self-Taught Online Class with Homework Due November 14
+* Data Structures: Lists
+  * List Basics
+  * List Operations
+  * n-Dimensional Lists
+* The import Statement
+* PEP 8 (coding style)
+* matplotlib - A Simple Example
+
+__Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb) - Due November 14
 
 ### November 14 - No Class
 
