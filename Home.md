@@ -47,7 +47,7 @@ __Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 
 ### November 14 - No Class
 
-### Lecture 4 (November 21) - [Last of the Basics](https://github.com/edmondb/pyto/blob/master/lectures/lecture_04/last_of_intro.ipynb)
+### Lecture 4 (November 21) - [Last of the Basics](http://github.com/edmondb/pyto/blob/master/lectures/lecture_04/last_of_intro.ipynb)
 
 * Data Structures: Sequences
 * Loops
