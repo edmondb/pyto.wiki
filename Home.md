@@ -47,4 +47,17 @@ __Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 
 ### November 14 - No Class
 
-### Lecture 4 (November 21)
+### Lecture 4 (November 21) - [Last of the Basics](https://github.com/edmondb/pyto/blob/master/lectures/lecture_04/last_of_intro.ipynb)
+
+* Data Structures: Sequences
+* Loops
+  * `for` Loop
+  * `while` Loop
+* List Comprehensions
+* Data Structures: Dictionaries
+* Conditionals
+  * `if` Statement
+  * `elif` Statement
+  * `else` Statement
+
+### Lecture 5 (November 28) - Functional Programming
