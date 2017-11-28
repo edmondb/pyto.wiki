@@ -44,6 +44,7 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 * matplotlib - A Simple Example
 
 __Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb) - Due November 14
+__Homework 2 (Answers):__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb)
 
 ### November 14 - No Class
 
@@ -60,4 +61,9 @@ __Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
   * `elif` Statement
   * `else` Statement
 
-### Lecture 5 (November 28) - Functional Programming
+### Lecture 5 (November 28) - [Functional Programming](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/functions.ipynb)
+
+* Structure
+* Arguments
+
+__Homework 3:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/hw3.ipynb) - Due December 5
