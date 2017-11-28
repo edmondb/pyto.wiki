@@ -43,7 +43,7 @@ __Homework 1:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 * PEP 8 (coding style)
 * matplotlib - A Simple Example
 
-__Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb) - Due November 14
+__Homework 2:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb) - Due November 14  
 __Homework 2 (Answers):__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/hw2.ipynb)
 
 ### November 14 - No Class
