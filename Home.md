@@ -67,3 +67,7 @@ __Homework 2 (Answers):__ [Link](http://github.com/edmondb/pyto/blob/master/lect
 * Arguments
 
 __Homework 3:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/hw3.ipynb) - Due December 5
+
+### Lecture 6 (December 5) - [Object-Oriented Programming]()
+
+### Lecture 7 (December 19) - [Package Development & Misc]()
