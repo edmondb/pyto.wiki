@@ -68,6 +68,14 @@ __Homework 2 (Answers):__ [Link](http://github.com/edmondb/pyto/blob/master/lect
 
 __Homework 3:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/hw3.ipynb) - Due December 5
 
-### Lecture 6 (December 5) - [Object-Oriented Programming]()
+### Lecture 6 (December 5) - [Object-Oriented Programming](http://github.com/edmondb/pyto/blob/master/lectures/lecture_06/Object-Oriented%20Python.ipynb)
 
-### Lecture 7 (December 19) - [Package Development & Misc]()
+* The _object_
+* The _class_ constructor
+* Instances
+* Attributes
+* Methods
+* Inheritance
+* Overloading
+
+### Lecture 7 (TBD) - [Package Development & Misc]()
