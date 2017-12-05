@@ -78,4 +78,4 @@ __Homework 3:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 * Inheritance
 * Overloading
 
-### Lecture 7 (TBD) - [Package Development & Misc]()
+### Lecture 7 (December 19) - [Package Development & Misc]()
