@@ -78,4 +78,8 @@ __Homework 3:__ [Link](http://github.com/edmondb/pyto/blob/master/lectures/lectu
 * Inheritance
 * Overloading
 
-### Lecture 7 (December 19) - [Package Development & Misc]()
+### Lecture 7 (December 19) - [Package Development](http://github.com/edmondb/pyto/blob/master/lectures/lecture_07/Packages.ipynb)
+
+* What is a Package?
+* The PyPI and Distributing
+* A sample package.
