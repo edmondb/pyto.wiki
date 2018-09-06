@@ -1,10 +1,9 @@
-### Prerequisites
+### Software Requirements
 
-* A computer/laptop. (Linux/Mac preferred, but I will allow Windows)
-* Anaconda for Python 3.6
-* Refer to email in regards to prior software/programming knowledge.
+Please see email sent prior to semester for reference or the "readme" at the root directory of this repository linked here.
 
-### Lecture 1 (October 17) - [Introduction to Python](http://github.com/edmondb/pyto/blob/master/lectures/lecture_01/Introduction.ipynb)
+
+### Lecture 1 (September 10) - [Introduction to Python](http://github.com/edmondb/pyto/blob/master/lectures/lecture_01/Introduction.ipynb)
 
 * About this class
 * Python History
