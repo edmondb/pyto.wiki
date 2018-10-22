@@ -14,3 +14,7 @@ Please see the "readme" at the root directory of this repository [here](http://g
 ### Lecture (October 8) - Holiday
 
 ### Lecture 3 (October 15) - [Data Structures](http://github.com/edmondb/pyto/blob/master/lectures/lecture_03/lecture_3.ipynb)
+
+### Lecture 4 (October 22) - [Data Structures (Continued)](http://github.com/edmondb/pyto/blob/master/lectures/lecture_04/lecture_4.ipynb)
+
+### Lecture (October 29) - Cancelled
