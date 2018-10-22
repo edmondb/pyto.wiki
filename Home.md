@@ -18,3 +18,15 @@ Please see the "readme" at the root directory of this repository [here](http://g
 ### Lecture 4 (October 22) - [Data Structures (Continued)](http://github.com/edmondb/pyto/blob/master/lectures/lecture_04/lecture_4.ipynb)
 
 ### Lecture (October 29) - Cancelled
+
+### Lecture (November 5) - Data Applications
+
+### Lecture (November 12) - Holiday
+
+### Lecture (November 19) - Functional Programming
+
+### Lecture (November 26) - Cancelled
+
+### Lecture (December 3) - Data Applications (Continued)
+
+### Lecture (December 10) - Introduction to OOP - Last Class
