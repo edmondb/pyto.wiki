@@ -19,7 +19,7 @@ Please see the "readme" at the root directory of this repository [here](http://g
 
 ### Lecture (October 29) - Cancelled
 
-### Lecture (November 5) - Data Applications
+### Lecture (November 5) - [Data Applications](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/lecture_5.ipynb)
 
 ### Lecture (November 12) - Holiday
 
