@@ -20,10 +20,11 @@ Please see the "readme" at the root directory of this repository [here](http://g
 ### Lecture (October 29) - Cancelled
 
 ### Lecture (November 5) - [Data Applications](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/lecture_5.ipynb)
+* __Note:__ [Solution to In-Class Exercise](http://github.com/edmondb/pyto/blob/master/lectures/lecture_05/lecture_5_solution.ipynb)
 
 ### Lecture (November 12) - Holiday
 
-### Lecture (November 19) - Functional Programming
+### Lecture (November 19) - [Functional Programming](http://github.com/edmondb/pyto/blob/master/lectures/lecture_06/lecture_6.ipynb)
 
 ### Lecture (November 26) - Cancelled
 
