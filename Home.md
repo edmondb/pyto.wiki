@@ -28,6 +28,6 @@ Please see the "readme" at the root directory of this repository [here](http://g
 
 ### Lecture (November 26) - Cancelled
 
-### Lecture (December 3) - Data Applications (Continued)
+### Lecture (December 3) - [Data Applications (Continued)](http://github.com/edmondb/pyto/blob/master/lectures/lecture_07/lecture_7.ipynb)
 
 ### Lecture (December 10) - Introduction to OOP - Last Class
