@@ -29,5 +29,7 @@ Please see the "readme" at the root directory of this repository [here](http://g
 ### Lecture (November 26) - Cancelled
 
 ### Lecture (December 3) - [Data Applications (Continued)](http://github.com/edmondb/pyto/blob/master/lectures/lecture_07/lecture_7.ipynb)
+* __Note:__ Updated on December 4
 
-### Lecture (December 10) - Introduction to OOP - Last Class
+### Lecture (December 10) - Cancelled
+* __Note:__ Lecture available: [Introduction to OOP - Last Class](http://github.com/edmondb/pyto/blob/master/lectures/lecture_08/Object-Oriented%20Python.ipynb)
